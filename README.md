@@ -51,11 +51,11 @@ Firmware sử dụng các hàng đợi riêng cho từng servo để xử lý nh
 
 Sơ đồ nguyên lý được thiết kế trên EasyEDA Pro, thể hiện khu động lực 12 V, nguồn servo 5 V, ESP32-S3, cảm biến màu, cảm biến IR và các nút nhấn.
 
-![Sơ đồ nguyên lý mạch điện](Automatic-conveyor-README-and-assets/Picture1.png)
+![Sơ đồ nguyên lý mạch điện](Automatic-conveyor-README-and-assets/automatic-conveyor-readme-assets/Picture1.png)
 
 ### 4.2. Sơ đồ đi dây thực tế
 
-![Sơ đồ đi dây và kết nối phần cứng](Automatic-conveyor-readme-assets/Picture2.png)
+![Sơ đồ nguyên lý mạch điện](Automatic-conveyor-README-and-assets/automatic-conveyor-readme-assets/Picture2.png)
 
 ### 4.3. Bảng chân ESP32-S3
 
